@@ -1,9 +1,9 @@
 ---
 branch: 01-foundation
-student: ""
+student: "Boss"
 group: ""
-date: ""
-mode: ""
+date: "2026-05-26"
+mode: "AI mentor"
 ---
 
 # Progress — 01-foundation
@@ -11,30 +11,32 @@ mode: ""
 ## Checkpoints
 
 ### 1. It Works
-- [ ] App runs at localhost:3000/posts
+- [x] App runs at localhost:3000/posts
 
 ### 2. Count Commands
-- [ ] Student can state the number of commands used
+- [x] Student can state the number of commands used (3 core: rails new, rails g scaffold, rails db:migrate)
 
 ### 3. Scaffold Files
-- [ ] Student can describe what's in `config/routes.rb`
+- [x] Student can describe what's in `config/routes.rb` (resources :posts = 8 routes)
 
 ---
 
 ## Interaction Log
-
-_(Record observations, questions, and interventions below)_
+- Asked for explanation of `rails routes` command
+- type: how-to, independence: asked-directly
+- Asked what `resources :posts` means
+- type: concept, independence: asked-directly
 
 ---
 
 ## Branch Summary
 
 ```yaml
-started: ""
-finished: ""
-completed:
-total_questions:
-independence_score:
-understanding_score:
-curiosity_score:
+started: "09:50"
+finished: "10:10"
+completed: true
+total_questions: 2
+independence_score: 3/5
+understanding_score: 4/5
+curiosity_score: 1/5
 ```
